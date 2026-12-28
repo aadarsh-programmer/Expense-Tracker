@@ -2,6 +2,8 @@
 
 This is a small project I made to keep track of income and expenses. I wanted to make something simple that helps me understand where my money goes.
 
+Playble Link https://aadarsh-programmer.github.io/Expense-Tracker/
+
 ## What it can do
 - Add income and expenses
 - Choose a category for each transaction
